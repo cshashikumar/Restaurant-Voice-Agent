@@ -1,0 +1,11 @@
+Flask
+Flask-CORS
+streamlit
+requests
+python-dotenv
+pydantic
+uvicorn
+fastapi
+websockets
+asyncio-mqtt
+aiohttp

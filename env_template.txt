@@ -1,0 +1,23 @@
+# Copy this file to .env and fill in your actual values
+
+# Flask Configuration
+SECRET_KEY=your-secret-key-here
+DEBUG=True
+PORT=5000
+
+# BlandAI Configuration (REQUIRED)
+BLAND_API_KEY=your-blandai-api-key-here
+BLANDAI_API_URL=https://api.bland.ai
+
+# Restaurant Knowledge Base (REQUIRED)
+RESTAURANT_KB=your-knowledge-base-id-here
+
+# Model Context Protocol Configuration (Optional for now)
+MCP_SERVER_URL=your-mcp-server-url-here
+MCP_API_KEY=your-mcp-api-key-here
+
+# Database Configuration (Optional)
+DATABASE_URL=sqlite:///restaurant_voice_agent.db
+
+# Logging Configuration
+LOG_LEVEL=INFO
